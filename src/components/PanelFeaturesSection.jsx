@@ -20,7 +20,7 @@ export default function PanelFeaturesSection() {
       <div className="container">
         <div className="text-center">
           <span className="panel-badge"><b>✓</b> Features</span>
-          <h2>Innovative <span>Solar</span> Panels</h2>
+          <h2>Parklands <span>Solar</span> Panels</h2>
           <p>Are Manufactured with Highest Quality Material Featuring Best in Class<br className="d-none d-md-block" /> Technology.</p>
           <div className="heading-lines"><i></i><i></i></div>
         </div>

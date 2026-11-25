@@ -1,6 +1,6 @@
-# Innovative Solar Solutions Website
+# Parklands Solar Website
 
-Responsive React + Bootstrap 5 recreation of the Innovative Solar Solutions company website.
+Responsive React + Bootstrap 5 recreation of the Parklands Solar company website.
 
 ## Development
 

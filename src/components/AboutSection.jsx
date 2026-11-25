@@ -24,8 +24,8 @@ export default function AboutSection() {
           </div>
           <div className="col-lg-6">
             <span className="section-badge"><b>✓</b> Welcome</span>
-            <h2 className="section-heading">Innovative <span>Solar Solutions</span></h2>
-            <p className="section-copy">INNOVATIVE specializes in manufacturing high-quality solar modules, utilizing stringent supply chain management to select our material suppliers. Our commitment to continuous product optimization and rigorous quality checks guarantees product reliability. We have extend our expertise to roofing solar projects for residential, commercial and industrial clients, enhancing our portfolio alongside panel manufacturing.</p>
+            <h2 className="section-heading"><span>Parklands Solar</span></h2>
+            <p className="section-copy">PARKLANDS specializes in manufacturing high-quality solar modules, utilizing stringent supply chain management to select our material suppliers. Our commitment to continuous product optimization and rigorous quality checks guarantees product reliability. We have extend our expertise to roofing solar projects for residential, commercial and industrial clients, enhancing our portfolio alongside panel manufacturing.</p>
             <div className="feature-grid">
               {features.map(({ icon: Icon, title, text }) => (
                 <div className="feature-box" key={title}><div className="feature-icon"><Icon /></div><div><h5>{title}</h5><p>{text}</p></div></div>
