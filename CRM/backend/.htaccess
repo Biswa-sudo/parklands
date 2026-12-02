@@ -1,0 +1,11 @@
+# No code needed in this file.
+
+RewriteEngine On
+
+# Block implementation folders.
+RewriteRule ^(src|config|bin|database|tests)(?:/|$) - [F,L]
+RewriteRule ^\.env(?:\.|$) - [F,L]
+
+# Allow backend/public, deny everything else.
+RewriteRule ^public(?:/|$) - [L]
+RewriteRule ^ - [F,L]

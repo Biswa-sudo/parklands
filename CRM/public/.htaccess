@@ -1,0 +1,4 @@
+RewriteEngine On
+
+# Route same-origin frontend API requests to the deployed PHP backend.
+RewriteRule ^api(?:/.*)?$ backend/public/index.php [QSA,L]
